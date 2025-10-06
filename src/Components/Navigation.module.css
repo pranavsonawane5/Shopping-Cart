@@ -1,0 +1,19 @@
+.link {
+   text-decoration: none;
+   color: azure; 
+   display: block;
+   padding: .5rem 1rem;
+}
+
+.link:hover{
+    color: #A9A9A9;
+}
+
+.linkItem{
+    text-decoration: none;
+    color: black;
+}
+.linkItem:hover{
+    text-decoration: none;
+    color: rgb(201, 97, 49);
+}

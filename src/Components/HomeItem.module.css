@@ -1,0 +1,16 @@
+.link {
+    text-decoration: none;
+    color: azure; 
+    display: block;
+    padding: .5rem 1rem;
+}
+ 
+.link:hover{
+    color: rgb(153, 75, 92);
+}
+
+.zoom:hover {
+    transition: 0.49s;
+    transform: scale(1.06); 
+    z-index: 1;
+}

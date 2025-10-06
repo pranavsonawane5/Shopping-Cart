@@ -1,0 +1,183 @@
+{
+    "Books": 
+    {
+        "description": "Love to read? Here's what we have in store for you!",
+        "items": 
+        {
+            "0": {
+                "id": "00",
+                "name": "All The Light We Cannot See",
+                "cost": 2569,
+                "deliveryCharges": 50,
+                "description": "Lorem ipsum dolor sit amet consectetur adipisicing elit.Alias nihil eaque animi hic ex perferendis quibusdam reprehenderit adipisci, veritatis sint numquam laboriosam corrupti consectetur accusantium esse est id, non aut.",
+                "url": "00.jpg"
+            },
+            "1": {
+                "id": "01",
+                "name": "She Who Became The Sun",
+                "cost": 2999,
+                "deliveryCharges": 50,
+                "description": "Lorem ipsum dolor sit amet consectetur adipisicing elit.Alias nihil eaque animi hic ex perferendis quibusdam reprehenderit adipisci, veritatis sint numquam laboriosam corrupti consectetur accusantium esse est id, non aut.",
+                "url": "01.jpg"
+            },
+            "2": {
+                "id": "02",
+                "name": "Half The Night Is Gone",
+                "cost": 1789,
+                "deliveryCharges": 50,
+                "description": "Lorem ipsum dolor sit amet consectetur adipisicing elit.Alias nihil eaque animi hic ex perferendis quibusdam reprehenderit adipisci, veritatis sint numquam laboriosam corrupti consectetur accusantium esse est id, non aut.",
+                "url": "02.jpg"
+            },
+            "3": {
+                "id": "03",
+                "name": "Remember Me",
+                "cost": 1800,
+                "deliveryCharges": 50,
+                "description": "Lorem ipsum dolor sit amet consectetur adipisicing elit.Alias nihil eaque animi hic ex perferendis quibusdam reprehenderit adipisci, veritatis sint numquam laboriosam corrupti consectetur accusantium esse est id, non aut.",
+                "url": "03.jpg"
+            },
+            "4": {
+                "id": "04",
+                "name": "The Kite Runner",
+                "cost": 1900,
+                "deliveryCharges": 50,
+                "description": "Lorem ipsum dolor sit amet consectetur adipisicing elit.Alias nihil eaque animi hic ex perferendis quibusdam reprehenderit adipisci, veritatis sint numquam laboriosam corrupti consectetur accusantium esse est id, non aut.",
+                "url": "04.jpg"
+            },
+            "5": {
+                "id": "04",
+                "name": "When The World Was Ours",
+                "cost": 2000,
+                "deliveryCharges": 50,
+                "description": "Lorem ipsum dolor sit amet consectetur adipisicing elit.Alias nihil eaque animi hic ex perferendis quibusdam reprehenderit adipisci, veritatis sint numquam laboriosam corrupti consectetur accusantium esse est id, non aut.",
+                "url": "05.jpg"
+            },
+            "6": {
+                "id": "04",
+                "name": "Blue Skies",
+                "cost": 2167,
+                "deliveryCharges": 50,
+                "description": "Lorem ipsum dolor sit amet consectetur adipisicing elit.Alias nihil eaque animi hic ex perferendis quibusdam reprehenderit adipisci, veritatis sint numquam laboriosam corrupti consectetur accusantium esse est id, non aut.",
+                "url": "06.jpg"
+            }
+        } 
+    },
+    "Phones": 
+    { 
+        "description": "Discover an exciting range of the coolest products!",
+        "items": 
+        {
+            "0": {
+                "id": "10",
+                "name": "Oneplus 9",  
+                "cost": 21911.58,
+                "deliveryCharges": 50,
+                "description": "Lorem ipsum dolor sit amet consectetur adipisicing elit.Alias nihil eaque animi hic ex perferendis quibusdam reprehenderit adipisci, veritatis sint numquam laboriosam corrupti consectetur accusantium esse est id, non aut.",
+                "url": "10.jpg"
+            },
+            "1": {
+                "id": "11",
+                "name": "Oneplus 8T",
+                "cost": 38549.53,
+                "deliveryCharges": 50,
+                "description": "Lorem ipsum dolor sit amet consectetur adipisicing elit.Alias nihil eaque animi hic ex perferendis quibusdam reprehenderit adipisci, veritatis sint numquam laboriosam corrupti consectetur accusantium esse est id, non aut.",
+                "url": "11.jpg"
+            },
+            "2": {
+                "id": "12",
+                "name": "OnePlus Nord N10",
+                "cost": 21094.54,
+                "deliveryCharges": 50,
+                "description": "Lorem ipsum dolor sit amet consectetur adipisicing elit.Alias nihil eaque animi hic ex perferendis quibusdam reprehenderit adipisci, veritatis sint numquam laboriosam corrupti consectetur accusantium esse est id, non aut.",
+                "url": "12.jpg"
+            },
+            "3": {
+                "id": "13",
+                "name": "Samsung Galaxy s20 ",
+                "cost": 40777.83,
+                "deliveryCharges": 50,
+                "description": "Lorem ipsum dolor sit amet consectetur adipisicing elit.Alias nihil eaque animi hic ex perferendis quibusdam reprehenderit adipisci, veritatis sint numquam laboriosam corrupti consectetur accusantium esse est id, non aut.",
+                "url": "13.jpg"
+            }
+        } 
+    },
+    "Grocery": 
+    { 
+        "description": "Purchase all the things you need to fill your pantry!",
+        "items": 
+        {
+            "0": {
+                "id": "20",
+                "name": "PLANTERS Salted Whole Cashews",
+                "cost": 1202,
+                "deliveryCharges": 50,
+                "description": "Lorem ipsum dolor sit amet consectetur adipisicing elit.Alias nihil eaque animi hic ex perferendis quibusdam reprehenderit adipisci, veritatis sint numquam laboriosam corrupti consectetur accusantium esse est id, non aut.",
+                "url": "20.jpg"
+            },
+            "1": {
+                "id": "21",
+                "name": "Pringles Chips - Cheddar Cheese",
+                "cost": 1707.62,
+                "deliveryCharges": 50,
+                "description": "Lorem ipsum dolor sit amet consectetur adipisicing elit.Alias nihil eaque animi hic ex perferendis quibusdam reprehenderit adipisci, veritatis sint numquam laboriosam corrupti consectetur accusantium esse est id, non aut.",
+                "url": "21.jpg"
+            },
+            "2": {
+                "id": "22",
+                "name": "Nutella Chocolate Hazelnut Spread",
+                "cost": 1800,
+                "deliveryCharges": 50,
+                "description": "Lorem ipsum dolor sit amet consectetur adipisicing elit.Alias nihil eaque animi hic ex perferendis quibusdam reprehenderit adipisci, veritatis sint numquam laboriosam corrupti consectetur accusantium esse est id, non aut.",
+                "url": "22.jpg"
+            },
+            "3": {
+                "id": "23",
+                "name": "Stauffers Ginger Snaps Bag",
+                "cost": 1143.12,
+                "deliveryCharges": 50,
+                "description": "Lorem ipsum dolor sit amet consectetur adipisicing elit.Alias nihil eaque animi hic ex perferendis quibusdam reprehenderit adipisci, veritatis sint numquam laboriosam corrupti consectetur accusantium esse est id, non aut.",
+                "url": "23.jpg"
+            }
+        } 
+    },
+    "Home decor": 
+    { 
+        "description": "Add personality to your home, shop to your heart's content!",
+        "items": 
+        {
+            "0": {
+                "id": "30",
+                "name": "Assorted Contemporary Table Lamp",
+                "cost": 5609,
+                "deliveryCharges": 50,
+                "description": "Lorem ipsum dolor sit amet consectetur adipisicing elit.Alias nihil eaque animi hic ex perferendis quibusdam reprehenderit adipisci, veritatis sint numquam laboriosam corrupti consectetur accusantium esse est id, non aut.",
+                "url": "30.jpg"
+            },
+            "1": {
+                "id": "31",
+                "name": "Wall Shelves",
+                "cost": 2199,
+                "deliveryCharges": 50,
+                "description": "Lorem ipsum dolor sit amet consectetur adipisicing elit.Alias nihil eaque animi hic ex perferendis quibusdam reprehenderit adipisci, veritatis sint numquam laboriosam corrupti consectetur accusantium esse est id, non aut.",
+                "url": "31.jpg"
+            },
+            "2": {
+                "id": "32",
+                "name": "Printed Canvas Wall Art",
+                "cost": 5999,
+                "deliveryCharges": 50,
+                "description": "Lorem ipsum dolor sit amet consectetur adipisicing elit.Alias nihil eaque animi hic ex perferendis quibusdam reprehenderit adipisci, veritatis sint numquam laboriosam corrupti consectetur accusantium esse est id, non aut.",
+                "url": "32.jpg"
+            },
+            "3": {
+                "id": "33",
+                "name": "Outdoor Swing Chair",
+                "cost": 8000,
+                "deliveryCharges": 50,
+                "description": "Lorem ipsum dolor sit amet consectetur adipisicing elit.Alias nihil eaque animi hic ex perferendis quibusdam reprehenderit adipisci, veritatis sint numquam laboriosam corrupti consectetur accusantium esse est id, non aut.",
+                "url": "33.jpg"
+            }
+        } 
+    }   
+}
+

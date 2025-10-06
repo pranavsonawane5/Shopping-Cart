@@ -1,0 +1,17 @@
+.quantity{
+    background-color: transparent !important;
+    color: black !important;
+    border-color: transparent !important;
+}
+.quantity:hover{
+    background-color: transparent !important;
+    cursor: auto !important;
+}
+
+.buttons{
+    border-radius: 25% !important;
+}
+
+.itemCard{
+    margin: 2% !important;
+}

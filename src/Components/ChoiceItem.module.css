@@ -1,0 +1,65 @@
+.link {
+    text-decoration: none;
+    color: rgb(78, 78, 78); 
+    font-weight: bold;
+    display: block;
+    padding: .5rem 1rem;
+}
+ 
+.link:hover{
+    transition: 0.7s;
+    color: black;
+}
+
+.link_ {
+    text-decoration: none;
+    color: white; 
+}
+.link_:hover {
+    text-decoration: none;
+    color: white; 
+}
+
+.card_{
+    margin: 5%;
+}
+
+.cardLink {
+    text-decoration: none;
+    color: black;
+    cursor: pointer; 
+}
+.cardLink:hover{
+    transition: 1s;
+    color: black;
+}
+.zoom:hover {
+    transition: 0.49s;
+    transform: scale(1.06); 
+    z-index: 1;
+}
+
+.addToCartButton{
+    background-color: rgb(80, 200, 120) !important;
+    border-color: rgb(80, 200, 120) !important;
+    margin:2%;  
+}
+
+.addToCartButton:hover{
+    transform: scale(1.06); 
+    transition: 0.4s;
+    background-color: rgb(109, 223, 147) !important; 
+    border-color: rgb(109, 223, 147) !important;
+}
+
+.wishlistButton{
+    margin:2%;
+    background-color: rgb(43, 201, 230) !important;
+    border-color: rgb(43, 201, 230) !important;
+}
+.wishlistButton:hover{
+    transform: scale(1.06); 
+    transition: 0.4s;
+    background-color: rgb(13, 219, 255) !important;
+    border-color: rgb(13, 219, 255) !important;
+}
